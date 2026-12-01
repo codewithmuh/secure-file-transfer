@@ -5,7 +5,7 @@
 # bundle goes to S3 and CloudFront instead; this image is local only.
 
 # ---- build: the bundle, with the Node version in .nvmrc (keep the two in step) ----
-FROM node:26.13.0-bookworm-slim@sha256:bc0a2afd3b74ce12222fc8bab99271e66257f021078f5f4a5d687a77d280c1d9 AS build
+FROM node:26.13.1-bookworm-slim@sha256:0042e17d232a87a2cd485be1da7900fca4d10a4ad11b29e9285da1d2e54798c9 AS build
 WORKDIR /web
 # Dependencies first: this layer stays cached until the lock file changes. No install scripts run (T-68).
 COPY package.json package-lock.json ./
