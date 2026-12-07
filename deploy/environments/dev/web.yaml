@@ -3,5 +3,5 @@
 # release workflows edit it: the build points dev at each new bundle, a promotion pull request copies the previous
 # environment's pointer, and reverting a merge is the rollback. Merging deploys it (.github/workflows/web-deploy.yml).
 # The zeros mean "never released".
-version: 0000000000000000000000000000000000000000
-manifest: sha256:0000000000000000000000000000000000000000000000000000000000000000
+version: 598dbdd1bf132abb073ca4e70dec98be5975c6d9
+manifest: sha256:1f050f973214b57fe6d4f02c0789d40abe3623974e64d46cb48d2d0669906ca0
