@@ -80,7 +80,7 @@ jobs:
           echo "${TERRAFORM_SHA256}  terraform.zip" | sha256sum --check --strict
           unzip -q -o terraform.zip terraform -d bin
           echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
-      - uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+      - uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
         with:
           role-to-assume: arn:aws:iam::${{ vars.AWS_ACCOUNT_ID }}:role/sft-bootstrap/sft-shared-terraform-deploy
           role-session-name: shared-${{ inputs.action }}-${{ github.run_id }}-${{ github.run_attempt }}
